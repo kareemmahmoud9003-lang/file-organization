@@ -1,0 +1,3 @@
+nema:fares alhware
+iD:10
+gread:100
